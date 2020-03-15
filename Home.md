@@ -34,7 +34,7 @@ _1110 0001 1010 0000 0011 0000 0000 1001_
 Machine language not only one, for every line in processors there’s a
 different machine languages in order to provide powerfully and fast ISA.
 
-** **ARM processor and ISA****
+****ARM processor and ISA****
 
 Instruction set architecture (ISA): is the design of machine language
 encoding. [2]
@@ -94,7 +94,7 @@ In pass two: The assembler read each line at a time and assembled the
 instruction using a symbol table that means generates machine code that
 instruction and so on until reading the whole line.
 
-** **Explanation of input for our project****
+** **Explanation of input for this project****
 
 The inputs for pass 1 are source code and operation
 code table.
@@ -137,7 +137,7 @@ support six types of ISA ARM, which are about 810 different instructions.
 5) Single data swap
 6) Software interrupt
 
-****Explanation of output for our project****
+****Explanation of output for this project****
 
  All outputs are symbol table, intermediate file, object file, and listing
 file.
