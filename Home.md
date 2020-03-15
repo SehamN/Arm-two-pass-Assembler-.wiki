@@ -30,7 +30,7 @@ _1110 0001 1010 0000 0011 0000 0000 1001_
 Machine language not only one, for every line in processors there’s a
 different machine languages in order to provide powerfully and fast ISA.
 
-### **1.2 ARM processor and ISA**
+ **1.2 ARM processor and ISA**
 
 Instruction set architecture (ISA): is the design of machine language
 encoding. [2]
@@ -52,7 +52,9 @@ IRQ as Interrupt Request and FIQ as the Fast Interrupt Request.
 ARM designed 64 bit and 32-bit multi-core RISC processor, RISC perform
  a limited number of instructions, because of that RISC can implement at
 a higher speed.[ 1]
-### ** Difference between ARM (32- bit) and (64 bit)**
+
+ ** Difference between ARM (32- bit) and (64 bit)**
+
 There are many points in difference between these two types one of them
 how much number of memory address can arm processor access from
 CPU register in another term different in a number of address buses of
@@ -76,7 +78,8 @@ heavy revision and may change from version to version.
 In [9], we used Oaksim for testing purposes, we checked our machine code
 output file against the output from Oaksim project.
 
-**### Two-pass assembler**
+** Two-pass assembler**
+
 Two-pass assembler implement two passes in the source assembly (input)
 program.
 In pass one: The assembler looking for any symbol in source assembly
@@ -87,7 +90,8 @@ In pass two: The assembler read each line at a time and assembled the
 instruction using a symbol table that means generates machine code that
 instruction and so on until reading the whole line.
 
-### **Explanation of input for our project**
+ **Explanation of input for our project**
+
 The inputs for pass 1 are source code and operation
 code table.
 1) Source code program: this code is implemented as an assembly input code
@@ -129,7 +133,8 @@ support six types of ISA ARM, which are about 810 different instructions.
 5) Single data swap
 6) Software interrupt
 
-**### Explanation of output for our project**
+** Explanation of output for our project**
+
  All outputs are symbol table, intermediate file, object file, and listing
 file.
 1) Symbol table: Is the table included all labels that the assembler find
@@ -150,7 +155,8 @@ of this file is the number of the line followed with location address next with
 machine corresponding to that address, and followed by original assembly
 instruction.
 
-**### User manual in CLI:**
+** User manual in CLI:**
+
 first, type the comment as appear in below  where the correct.txt is
 input source assembly file and list.txt is the object output file, between them we
 type o in order to indicate to the assembler to translate input file to object
@@ -164,7 +170,7 @@ listing.txt file which created to show the result.
 
 If there’s an error it appeared on the same screen as in screenshots folder images 
 
-**### conclusions**
+** conclusions**
 
 We overcome the major difficulties that find in one pass assembler, the first
 one is how to assemble code in one pass, and future label reference
@@ -176,7 +182,8 @@ source code, and generate an intermediate file which is input to pass 2, pass
 ARM ISA, and using prepared symbol table, intermediate file in previous
 pass.
 
-**###  Future works**
+**  Future works**
+
 As future work, we intend to include all type of ISA which not support in our
 a project like Coprocessor data operation, Coprocessor registers transfer and
 Coprocessor data transfer, also to make our project more validation by
@@ -188,3 +195,15 @@ efficiency and always workable and usable all the time since support both
 version and type of ARM processor 32 bit and 64 bit.
 Also, we intend to work on a newer version of and ISA has more instructions
 and comments.
+
+**References**
+
+[1] Community.arm.com
+[2] iitd-plos.github.io/col718/ref/arm-instructionset.pdf
+[3]static.docs.arm.com/100076/0100/arm_instruction_set_reference_guide_100076_0100_00_en.pdf
+[4] www.geeksforgeeks.org/difference-32-bit-64-bit-operating-systems
+[5] watelectronics.com/arm-processor-architecture-working 10/1/2020
+[6]http://www.ee.ncu.edu.tw/~jfli/soc/lecture/ARM9.pdf 8/1/2020
+[7] github.com/ayushoriginal/Two-pass-Assembler Ayush Pareek Carnegie Mellon University. linkedin.com/in/ayushpareek 8/1/2020
+[8] https://github.com/dm430/ARM-Assembler
+[9] https://github.com/Wunkolo/OakSim 11/1/2020
