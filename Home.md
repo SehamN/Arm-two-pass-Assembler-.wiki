@@ -19,18 +19,22 @@ and one’s .this series called binary code.
 This binary encoded is what the processors in computer built to execute.
 For example, to copies value from register 9 to register 4 we write it in
 assembly language like:
+
 **MOV R4, R9 ;**
+
+
 The programmer doesn’t directly write it in the binary language since it is hard to
 read and understand a long binary series.
 So the programmer would use an assembler to translate this assembly
 instruction to corresponding binary series to be executable by computers.
 This is a machine language corresponding instruction: it’s a binary series
+
 _1110 0001 1010 0000 0011 0000 0000 1001_
 
 Machine language not only one, for every line in processors there’s a
 different machine languages in order to provide powerfully and fast ISA.
 
- **1.2 ARM processor and ISA**
+** **ARM processor and ISA****
 
 Instruction set architecture (ISA): is the design of machine language
 encoding. [2]
@@ -53,7 +57,7 @@ ARM designed 64 bit and 32-bit multi-core RISC processor, RISC perform
  a limited number of instructions, because of that RISC can implement at
 a higher speed.[ 1]
 
- ** Difference between ARM (32- bit) and (64 bit)**
+ ****Difference between ARM (32- bit) and (64 bit)****
 
 There are many points in difference between these two types one of them
 how much number of memory address can arm processor access from
@@ -78,7 +82,7 @@ heavy revision and may change from version to version.
 In [9], we used Oaksim for testing purposes, we checked our machine code
 output file against the output from Oaksim project.
 
-** Two-pass assembler**
+****Two-pass assembler****
 
 Two-pass assembler implement two passes in the source assembly (input)
 program.
@@ -90,7 +94,7 @@ In pass two: The assembler read each line at a time and assembled the
 instruction using a symbol table that means generates machine code that
 instruction and so on until reading the whole line.
 
- **Explanation of input for our project**
+** **Explanation of input for our project****
 
 The inputs for pass 1 are source code and operation
 code table.
@@ -133,7 +137,7 @@ support six types of ISA ARM, which are about 810 different instructions.
 5) Single data swap
 6) Software interrupt
 
-** Explanation of output for our project**
+****Explanation of output for our project****
 
  All outputs are symbol table, intermediate file, object file, and listing
 file.
@@ -155,7 +159,7 @@ of this file is the number of the line followed with location address next with
 machine corresponding to that address, and followed by original assembly
 instruction.
 
-** User manual in CLI:**
+****User manual in CLI:****
 
 first, type the comment as appear in below  where the correct.txt is
 input source assembly file and list.txt is the object output file, between them we
@@ -170,7 +174,7 @@ listing.txt file which created to show the result.
 
 If there’s an error it appeared on the same screen as in screenshots folder images 
 
-** conclusions**
+****Conclusions****
 
 We overcome the major difficulties that find in one pass assembler, the first
 one is how to assemble code in one pass, and future label reference
@@ -182,7 +186,7 @@ source code, and generate an intermediate file which is input to pass 2, pass
 ARM ISA, and using prepared symbol table, intermediate file in previous
 pass.
 
-**  Future works**
+****Future works****
 
 As future work, we intend to include all type of ISA which not support in our
 a project like Coprocessor data operation, Coprocessor registers transfer and
